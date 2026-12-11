@@ -17,10 +17,15 @@
 - **Fan control** for the fans plugged into your motherboard:
   - **Auto** leaves the fan to your BIOS.
   - **Fixed** holds it at a speed you choose.
-  - **Curve** follows the CPU or GPU temperature along a curve you drag into shape.
+  - **Curve** follows the CPU, the GPU, whichever is hotter, or a motherboard sensor, along a curve you drag into shape.
+- **Profiles:** Quiet, Balanced and Performance, each with its own fan settings, switchable from the tray.
+- **Fan names and calibration:** rename your fans, and let Singularity find the lowest speed each one keeps spinning at.
+- **All temperatures:** every sensor Singularity finds, including motherboard and NVMe drives.
+- **English and Spanish**, following Windows' language.
 - **Restore Auto** hands every fan back to the BIOS with one click.
 - **Tray icon** showing the current temperature, colored when things get hot.
 - **Starts with Windows** in the tray, without a UAC prompt each time.
+- **Update notice:** once a day, Singularity asks GitHub whether a newer version exists and tells you if so. It sends nothing about you or your PC, and you can turn it off in the menu.
 - **Small and quiet:** no ads, no accounts, no telemetry, no background services.
 
 ![Fan curve editor](docs/curve.png)
@@ -28,7 +33,7 @@
 ## Safety
 
 - When Singularity closes or is uninstalled, the fans go back to BIOS control. If it's ever killed abruptly, it hands them back the next time it starts.
-- A controlled fan never goes below 20 %.
+- A controlled fan never goes below 20 %, or below its calibrated minimum.
 - If the CPU reaches **90 °C**, every fan Singularity controls goes to 100 % until it drops below 85 °C.
 - If a temperature sensor stops responding, or the board refuses a speed change, the affected fans go back to the BIOS.
 - GPU fans are shown but never changed.
@@ -53,7 +58,9 @@ To uninstall, use **Settings → Apps**. The fans go back to the BIOS, and you'r
 
 ## Problems or ideas
 
-Open an [issue](https://github.com/ItsBlankSpace/Singularity/issues). Include your motherboard model, which fans you tried to control and what happened.
+Open the Singularity menu (the **⋯** button, or right-click the tray icon) and choose **Report a problem…**. It copies a diagnostics report and opens a new [issue](https://github.com/ItsBlankSpace/Singularity/issues) on GitHub: paste the report with Ctrl+V and describe what happened.
+
+The report lists Singularity's version, Windows' version, the hardware and sensors Singularity found, your fans' settings and recent errors. It doesn't include your name, your PC's name or your files, and nothing is sent until you post the issue yourself.
 
 ## License
 
