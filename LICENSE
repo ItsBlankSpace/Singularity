@@ -1,0 +1,25 @@
+Singularity — Freeware License
+
+Copyright (c) 2026 ItsBlankSpace. All rights reserved.
+
+1. Use. You may download, install and use Singularity free of charge, for
+   personal or commercial purposes, on any number of computers.
+
+2. Restrictions. You may not:
+   a. sell, rent or otherwise charge for Singularity;
+   b. redistribute Singularity or its installer, except by linking to the
+      official download page (https://github.com/ItsBlankSpace/Singularity);
+   c. modify, decompile, disassemble or reverse engineer Singularity, except
+      as far as applicable law expressly permits it despite this limitation.
+
+3. Third-party components. Singularity includes open-source libraries that are
+   licensed under their own terms (listed in THIRD-PARTY-NOTICES.txt, installed
+   with the app). Nothing in this license limits your rights under those terms.
+
+4. No warranty. Singularity is provided "as is", without warranty of any kind.
+   Changing fan speeds can affect your hardware's temperatures. You use
+   Singularity at your own risk.
+
+5. Limitation of liability. In no event shall the author be liable for any
+   claim, damages or other liability, including damage to hardware or loss of
+   data, arising from the use of or inability to use Singularity.
