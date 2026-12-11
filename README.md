@@ -21,6 +21,7 @@
 - **Profiles:** Quiet, Balanced and Performance, each with its own fan settings, switchable from the tray.
 - **Fan names and calibration:** rename your fans, and let Singularity find the lowest speed each one keeps spinning at.
 - **All temperatures:** every sensor Singularity finds, including motherboard and NVMe drives.
+- **Advanced mode** (optional): graphics card fan control (experimental), fan groups, a lower or zero minimum speed for fans that can handle it, per-fan reaction speed, curves with up to 8 points and any sensor as their source, and adjustable emergency limits.
 - **English and Spanish**, following Windows' language.
 - **Restore Auto** hands every fan back to the BIOS with one click.
 - **Tray icon** showing the current temperature, colored when things get hot.
@@ -30,13 +31,15 @@
 
 ![Fan curve editor](docs/curve.png)
 
+![Advanced settings](docs/advanced.png)
+
 ## Safety
 
 - When Singularity closes or is uninstalled, the fans go back to BIOS control. If it's ever killed abruptly, it hands them back the next time it starts.
-- A controlled fan never goes below 20 %, or below its calibrated minimum.
-- If the CPU reaches **90 °C**, every fan Singularity controls goes to 100 % until it drops below 85 °C.
+- A controlled fan never goes below 20 %, or below its calibrated minimum, unless you choose a lower minimum in advanced mode.
+- If the CPU reaches **90 °C** (adjustable in advanced mode), every fan Singularity controls goes to 100 % until it drops 5 °C.
 - If a temperature sensor stops responding, or the board refuses a speed change, the affected fans go back to the BIOS.
-- GPU fans are shown but never changed.
+- GPU fans are only shown unless you turn on graphics card fan control in advanced mode. While it's on, the GPU temperature has its own emergency limit (85 °C), and the fan goes back to the driver when Singularity closes.
 
 ## Requirements
 
